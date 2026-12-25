@@ -1,0 +1,62 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>بياناتك — ميزان</title>
+<meta name="theme-color" content="#0A0B0E">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='11' fill='%230A0B0E'/><path d='M10 26h6l4-11 4 15 4-8h4' stroke='%23C9F227' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="hdr"></div>
+<section style="padding-top:2rem"><div class="wrap" style="max-width:820px">
+ <span class="eyebrow">الخطوة ١ من ٢</span>
+ <h1 style="font-size:clamp(1.6rem,4vw,2.4rem);margin:.4rem 0 .6rem">بياناتك — عشان الخطة تطلع على مقاسك</h1>
+ <p style="color:var(--muted);margin-bottom:1.6rem">كل حقل بيأثر على أرقامك. دقيقة ونص وخلاص.</p>
+ <form id="f" class="form-card" novalidate>
+  <div>
+   <div class="step-title"><i>١</i> بيانات الجسم</div>
+   <div class="form-grid" style="margin-top:.9rem">
+    <div class="field"><label for="age">السن (سنة)</label><input id="age" name="age" type="number" min="10" max="80" inputmode="numeric" placeholder="18"><span class="err">السن لازم بين ١٠ و٨٠</span></div>
+    <div class="field"><label for="sex">النوع</label><select id="sex" name="sex"><option value="male">ذكر</option><option value="female">أنثى</option></select></div>
+    <div class="field"><label for="height">الطول (سم)</label><input id="height" name="height" type="number" min="120" max="220" inputmode="numeric" placeholder="175"><span class="err">الطول لازم بين ١٢٠ و٢٢٠ سم</span></div>
+    <div class="field"><label for="weight">الوزن (كجم)</label><input id="weight" name="weight" type="number" min="30" max="250" step="0.5" inputmode="decimal" placeholder="70"><span class="err">الوزن لازم بين ٣٠ و٢٥٠ كجم</span></div>
+   </div>
+  </div>
+  <div>
+   <div class="step-title"><i>٢</i> هدفك</div>
+   <input type="hidden" name="goal" value="bulk">
+   <div class="pick" data-name="goal" style="margin-top:.9rem">
+    <button type="button" class="pick-opt" data-v="bulk">تضخيم<small>أزيد عضل ووزن</small></button>
+    <button type="button" class="pick-opt" data-v="cut">تنشيف<small>أخس دهون وأحافظ على العضل</small></button>
+    <button type="button" class="pick-opt" data-v="maintain">حفاظ<small>أثبت وزني وأتحسن في القوة</small></button>
+   </div>
+  </div>
+  <div>
+   <div class="step-title"><i>٣</i> مستواك</div>
+   <input type="hidden" name="level" value="beginner">
+   <div class="pick" data-name="level" style="margin-top:.9rem">
+    <button type="button" class="pick-opt" data-v="beginner">مبتدئ<small>مش بتمرن بانتظام</small></button>
+    <button type="button" class="pick-opt" data-v="intermediate">متوسط<small>بتمرن من فترة</small></button>
+    <button type="button" class="pick-opt" data-v="advanced">متقدم<small>منتظم من سنة أو أكتر</small></button>
+   </div>
+  </div>
+  <div>
+   <div class="step-title"><i>٤</i> تمرينك</div>
+   <div class="form-grid" style="margin-top:.9rem">
+    <div class="field"><label for="days">أيام التمرين في الأسبوع</label><select id="days" name="days"><option value="2">٢ أيام</option><option value="3">٣ أيام</option><option value="4">٤ أيام</option><option value="5">٥ أيام</option><option value="6">٦ أيام</option></select></div>
+    <div class="field"><label for="duration">مدة التمرين</label><select id="duration" name="duration"><option value="30">٣٠ دقيقة</option><option value="45">٤٥ دقيقة</option><option value="60">٦٠ دقيقة</option><option value="75">٧٥ دقيقة</option></select></div>
+    <div class="field full"><label for="place">مكان التمرين</label><select id="place" name="place"><option value="gym">جيم (أجهزة وأوزان)</option><option value="homew">البيت بأوزان (دمبل/حزام)</option><option value="homen">البيت بدون أدوات</option></select></div>
+    <div class="field full"><label for="daily">حركتك في اليوم غير التمرين</label><select id="daily" name="daily"><option value="low">قاعد أغلب اليوم (مذاكرة/شاشة)</option><option value="mid">متوسطة (مشي ومواصلات)</option><option value="high">كتير (شغل بيعتمد على الحركة)</option></select></div>
+   </div>
+  </div>
+  <div>
+   <div class="step-title"><i>٥</i> إصابة أو مرض (اختياري)</div>
+   <div class="field" style="margin-top:.9rem"><label for="injury">اكتب أي إصابة أو حالة صحية عندك</label><textarea id="injury" name="injury" rows="2" placeholder="مثال: ألم في الركبة اليمين، أو مفيش"></textarea>
+   <span style="font-size:.8rem;color:var(--muted)">لو كتبت إصابة، هنشيل التمارين اللي بتزوّد الحمل عليها ونحطلك تنبيه.</span></div>
+  </div>
+  <button class="btn btn-volt btn-block" type="submit" style="font-size:1.05rem">اعمل خطتي ←</button>
+  <p style="font-size:.8rem;color:var(--muted);text-align:center">بياناتك بتتحفظ على جهازك بس، ومش بتتبعت لأي حد.</p>
+ </form>
+</div></section>
+<div id="ftr"></div>
+<script src="data.js"></script><script src="app.js"></script>
+<script>layout('form');pageForm();</script>
+</body></html>

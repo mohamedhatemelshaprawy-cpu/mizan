@@ -1,0 +1,36 @@
+<!doctype html><html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل بالعربي — إزاي تضخّم وتغذّي نفسك | ميزان</title>
+<meta name="description" content="شرح بالعربي لإزاي تضخّم، إزاي تحافظ على صحتك، وإزاي تغذّي نفسك — والمعادلات اللي ميزان بيحسب بيها: Mifflin-St Jeor وTDEE والماكروز.">
+<meta name="theme-color" content="#0A0B0E">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><rect width='40' height='40' rx='11' fill='%230A0B0E'/><path d='M10 26h6l4-11 4 15 4-8h4' stroke='%23C9F227' stroke-width='3' fill='none' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="hdr"></div>
+<section style="padding-top:2rem"><div class="wrap" style="max-width:900px">
+ <span class="eyebrow">دليل</span>
+ <h1 style="font-size:clamp(1.6rem,4vw,2.4rem);margin:.4rem 0 1.4rem">اعرف إنت بتعمل إيه — بالعربي</h1>
+ <div class="guide-grid" id="guide"></div>
+ <div class="card" id="math" style="margin-top:1.4rem">
+  <h3>المعادلات اللي بنحسب بيها</h3>
+  <p><b>BMR (معدل الأيض الأساسي) — Mifflin-St Jeor:</b></p>
+  <ul>
+   <li>رجال: ‎(10 × الوزن بالكجم) + (6.25 × الطول بالسم) − (5 × السن) + 5</li>
+   <li>نساء: ‎(10 × الوزن) + (6.25 × الطول) − (5 × السن) − 161</li>
+  </ul>
+  <p style="margin-top:.8rem"><b>TDEE (احتياجك اليومي):</b> BMR × معامل النشاط — من ١.٣٧٥ (٢–٣ أيام تمرين) لحد ١.٧٢٥ (٦ أيام)، مع تعديل بسيط حسب حركتك في اليوم.</p>
+  <p><b>الهدف:</b> تضخيم = TDEE + ١٢٪ (بحد أدنى +٢٥٠ سعرة) · تنشيف = TDEE − ١٨–٢٠٪ · حفاظ = TDEE.</p>
+  <p><b>البروتين:</b> تضخيم ١.٨ جم/كجم · تنشيف ٢.٢ جم/كجم · حفاظ ١.٨ جم/كجم. <b>الدهون:</b> ٢٥٪ من السعرات (بحد أدنى ٠.٧ جم/كجم). <b>الكارب:</b> باقي السعرات.</p>
+  <p><b>المية:</b> ٣٥ مل لكل كيلو + ٥٠٠ مل يوم التمرين.</p>
+  <p style="font-size:.85rem;color:var(--muted);margin-top:.8rem">المعادلات دي تقديرية ومبنية على متوسطات علمية، والنتيجة الفعلية بتختلف من جسم لجسم. عدّل السعرات ١٠٠–١٥٠ سعرة بعد ٣ أسابيع لو الوزن مش بيتحرك.</p>
+ </div>
+ <div class="warn" style="margin-top:1.4rem"><p>⚠️ ميزان أداة تعليمية ومش بديل عن دكتور أو أخصائي تغذية. لو عندك مرض مزمن (سكر، ضغط، قلب)، حمل، أو إصابة، استشير مختص قبل أي برنامج تمرين أو نظام أكل.</p></div>
+ <div style="text-align:center;margin:2rem 0"><a class="btn btn-volt" href="form.html">اعمل خطتي دلوقتي</a></div>
+</div></section>
+<div id="ftr"></div>
+<script src="data.js"></script><script src="app.js"></script>
+<script>
+layout('guide');
+document.getElementById('guide').innerHTML=Object.values(GUIDE).map(g=>`<div class="card"><h3>${g.title}</h3>${g.body.map(p=>`<p>${p}</p>`).join('')}<ul>${g.tips.map(t=>`<li>${t}</li>`).join('')}</ul></div>`).join('');
+</script>
+</body></html>
