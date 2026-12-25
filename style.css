@@ -229,3 +229,6 @@ footer.site a:hover{color:var(--volt)}
  .days,.meals{grid-template-columns:1fr 1fr}
  h2{font-size:1.2rem}
 }
+.logtable{width:100%;border-collapse:collapse;font-size:.9rem;margin-top:.6rem}
+.logtable th{text-align:start;font-size:.75rem;color:var(--muted);border-bottom:1px solid var(--line);padding:.4rem 0}
+.logtable td{padding:.5rem 0;border-bottom:1px solid #F1EFE7}
